@@ -21,6 +21,9 @@
   - [ ] this holds the batch object from above, new surface list boundary
 - [ ] create_thundr_surf_for_el will add to the parent viewport
 
+## Dakota TODO
+- [ ] perf issues in text example on linux?
+
 ## Perf ideas
 - [ ] Save mappings to common things like window list resources
 - [ ] Eliminate cbuf re-recording when possible
